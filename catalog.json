@@ -1,0 +1,33 @@
+{
+  "store": {
+    "version": "1.4",
+    "versionCode": 5,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.4.apk",
+    "sha256": "c6eeae320ef4beccb18f6e3b8b18f0bf8b7bdbf841d66dfd50f7e892fbb8e8c1"
+  },
+  "games": [
+    {
+      "id": "apex-jungle",
+      "title": "Apex Jungle",
+      "tagline": "Swing, climb and tag your friends through the treetops.",
+      "platform": "Quest VR",
+      "package": "",
+      "apk": "",
+      "sha256": "",
+      "version": "",
+      "versionCode": 0,
+      "cover": "img/apex-hero.jpg",
+      "shots": [
+        "img/apex-1.jpg",
+        "img/apex-2.jpg",
+        "img/apex-3.jpg"
+      ],
+      "about": "A friendly multiplayer VR game. You're an ape with no legs and very long arms, so you get around by grabbing, climbing and throwing yourself across the jungle.",
+      "features": [
+        "Canopy Basin, a huge jungle map with a waterfall, temple ruins, rope bridges and a mangrove swamp",
+        "Jungle Gems hidden around the map to find and spend",
+        "The Gem Market: hats, fur dyes, face paint, gear and hand trails"
+      ]
+    }
+  ]
+}
