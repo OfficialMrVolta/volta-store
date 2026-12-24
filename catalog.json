@@ -15,8 +15,7 @@
       "color": "orange"
     }
   ],
-  "games": [],
-  "hidden": [
+  "games": [
     {
       "id": "apex-jungle",
       "title": "Apex Jungle",
@@ -42,6 +41,7 @@
       "developer": "B86B485EE2CF44C3"
     }
   ],
+  "hidden": [],
   "notice": {
     "text": "67"
   }
