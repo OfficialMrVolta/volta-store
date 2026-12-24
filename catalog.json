@@ -1,9 +1,9 @@
 {
   "store": {
-    "version": "3.0",
-    "versionCode": 21,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-3.0.apk",
-    "sha256": "45f560308ad7cfe4b1e12f5c4825fc506eb4ddcef8b18efe5ae44b918e229b07"
+    "version": "3.1",
+    "versionCode": 22,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-3.1.apk",
+    "sha256": "c78bf8bcc3da17a9e42a8d8767310b4113272bf4c58e05cd055894044387739e"
   },
   "owner": "B86B485EE2CF44C3",
   "links": [
