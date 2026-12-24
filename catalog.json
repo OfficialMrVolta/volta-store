@@ -1,9 +1,9 @@
 {
   "store": {
-    "version": "2.8",
-    "versionCode": 19,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-2.8.apk",
-    "sha256": "58f12c54e7eb5da60ee4a759f35ef474f2239d7f973b1013d767afe1883e9634"
+    "version": "2.9",
+    "versionCode": 20,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-2.9.apk",
+    "sha256": "538e771737426e6c8fc00371155d22f5dd06142a19f59e47d195c454ea70b01b"
   },
   "owner": "B86B485EE2CF44C3",
   "links": [
