@@ -1,12 +1,19 @@
 {
   "store": {
-    "version": "1.7",
-    "versionCode": 8,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.7.apk",
-    "sha256": "fddf7c8955ae5d9b1d4ec29fd3f80f1a52ebd82606a00faea4761f334ab25b2e"
+    "version": "1.8",
+    "versionCode": 9,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.8.apk",
+    "sha256": "ab3cd487e1bac7fda67cab31ddff4b524cc7efeded3ae10a5b6eb19a33e4cab2"
   },
+  "owner": "B86B485EE2CF44C3",
   "links": [],
-  "developers": [],
+  "developers": [
+    {
+      "id": "B86B485EE2CF44C3",
+      "name": "Volta Incorporated",
+      "github": "OfficialMrVolta"
+    }
+  ],
   "games": [
     {
       "id": "apex-jungle",
@@ -29,7 +36,8 @@
         "Canopy Basin, a huge jungle map with a waterfall, temple ruins, rope bridges and a mangrove swamp",
         "Jungle Gems hidden around the map to find and spend",
         "The Gem Market: hats, fur dyes, face paint, gear and hand trails"
-      ]
+      ],
+      "developer": "B86B485EE2CF44C3"
     }
   ]
 }
