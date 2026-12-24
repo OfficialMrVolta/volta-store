@@ -6,7 +6,12 @@
     "sha256": "d620659a25b40c67042a3bf52b175a33e76311e1930861f5813d27b3ba893f8d"
   },
   "owner": "B86B485EE2CF44C3",
-  "links": [],
+  "links": [
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/qyYu65fXEZ"
+    }
+  ],
   "developers": [
     {
       "id": "B86B485EE2CF44C3",
