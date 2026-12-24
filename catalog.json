@@ -1,10 +1,11 @@
 {
   "store": {
-    "version": "1.4",
-    "versionCode": 5,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.4.apk",
-    "sha256": "c6eeae320ef4beccb18f6e3b8b18f0bf8b7bdbf841d66dfd50f7e892fbb8e8c1"
+    "version": "1.5",
+    "versionCode": 6,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.5.apk",
+    "sha256": "bd2437d5fc991b8c988abf3ce8b4c19a203df7d7418617a1d68881a9a5ee15ec"
   },
+  "developers": [],
   "games": [
     {
       "id": "apex-jungle",
