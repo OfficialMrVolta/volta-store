@@ -2,7 +2,7 @@
 
 The Android app for Volta Incorporated games.
 
-**[Download the app (1.5)](https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.5.apk)** and open it to install. Needs Android 8 or newer.
+**[Download the app (1.6)](https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-1.6.apk)** and open it to install. Needs Android 8 or newer.
 
 The app reads `catalog.json` each time it opens. That file lists the games and the newest version of the app.
 
