@@ -44,6 +44,27 @@
         "The Gem Market: hats, fur dyes, face paint, gear and hand trails"
       ],
       "developer": "B86B485EE2CF44C3"
+    },
+    {
+      "id": "epic-games-store",
+      "package": "com.epicgames.portal",
+      "sha256": "4612bfeb2ecea8156faf4c3995f106fa935daf34233eb1c062a9c92d3f29b791",
+      "version": "1.7.4",
+      "versionCode": 50112,
+      "title": "Epic Games Store",
+      "tagline": "iejruejejeiejejeieeikeekekejejejejdjdjejjejejejejejej",
+      "platform": "Mac",
+      "about": "Jeuejejenejejejejrjejrnrjejejejebrhrhenejejjejeje",
+      "features": [
+        "Jrrjjrjdjdjdjrjejjrirjejeejeejennendbdnrjrjrnjrjr"
+      ],
+      "cover": "",
+      "shots": [
+        "https://discord.gg/qyYu65fXEZ"
+      ],
+      "developer": "B86B485EE2CF44C3",
+      "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/epic-games-store-50112-my1m3ejz.apk",
+      "news": "Ueirjejejenehehehehejjjejjejeieenneheejeheheh"
     }
   ],
   "hidden": []
