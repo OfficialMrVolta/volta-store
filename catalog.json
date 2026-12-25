@@ -1,15 +1,13 @@
 {
   "store": {
-    "version": "5.1",
-    "versionCode": 29,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.1.apk",
-    "sha256": "bccbb50f3eaf72eabbe51e522ff84eab5b853337d5fa5cd96eb14b177554422f",
+    "version": "5.2",
+    "versionCode": 30,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.2.apk",
+    "sha256": "b95d6cada1a3598f009fc4499e65f34202465049204a71a41a69fd67312e4bb2",
     "notes": [
-      "A change log with every version of the store, on the Account tab.",
-      "After an update, the Store tab lists what changed.",
-      "From now on, you can read what’s in an update before you tap Update.",
-      "Tapping the “updated” notification opens the change log.",
-      "Removed “Talk to Volta” from the Account tab. Feedback is on each game’s page."
+      "Fixed the app closing when you turn on the inbox or send feedback on newer Android versions.",
+      "Alerts for wishlist games and new messages work on newer Android versions.",
+      "If the app ever closes by accident, it tells you why when you open it again."
     ]
   },
   "owner": "B86B485EE2CF44C3",
