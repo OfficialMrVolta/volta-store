@@ -1,13 +1,14 @@
 {
   "store": {
-    "version": "5.3",
-    "versionCode": 31,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.3.apk",
-    "sha256": "e7a4631c7242baa58a2df929e5571a4728f9bf91df8e405c595f515acbd1235f",
+    "version": "6.0",
+    "versionCode": 32,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-6.0.apk",
+    "sha256": "6ff7eb917dc6011a309a12dab16b24b0e162c7e1862397a77adacf6aa44476e0",
     "notes": [
-      "The store owner can look up players and see their profile, reviews and messages.",
-      "The owner can send warnings and ban people for a while or for good. You’ll see the reason in the app.",
-      "The sign-up page says what Volta can see about you."
+      "Eight new games that play right in the store, with nothing to download.",
+      "Message friends on the Social tab, with stickers and games to share.",
+      "Voice calls with friends, with mute and speaker.",
+      "A new look, and the store does less work when it opens."
     ]
   },
   "owner": "B86B485EE2CF44C3",
