@@ -1,13 +1,13 @@
 {
   "store": {
-    "version": "5.2",
-    "versionCode": 30,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.2.apk",
-    "sha256": "b95d6cada1a3598f009fc4499e65f34202465049204a71a41a69fd67312e4bb2",
+    "version": "5.3",
+    "versionCode": 31,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.3.apk",
+    "sha256": "e7a4631c7242baa58a2df929e5571a4728f9bf91df8e405c595f515acbd1235f",
     "notes": [
-      "Fixed the app closing when you turn on the inbox or send feedback on newer Android versions.",
-      "Alerts for wishlist games and new messages work on newer Android versions.",
-      "If the app ever closes by accident, it tells you why when you open it again."
+      "The store owner can look up players and see their profile, reviews and messages.",
+      "The owner can send warnings and ban people for a while or for good. You’ll see the reason in the app.",
+      "The sign-up page says what Volta can see about you."
     ]
   },
   "owner": "B86B485EE2CF44C3",
