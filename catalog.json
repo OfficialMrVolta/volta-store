@@ -1,14 +1,14 @@
 {
   "store": {
-    "version": "6.0",
-    "versionCode": 32,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-6.0.apk",
-    "sha256": "6ff7eb917dc6011a309a12dab16b24b0e162c7e1862397a77adacf6aa44476e0",
+    "version": "7.0",
+    "versionCode": 33,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-7.0.apk",
+    "sha256": "bc3e6a577546c4e8565e6dd1217206ec701be9dd5987bbaa32074ca7e24b05fb",
     "notes": [
-      "Eight new games that play right in the store, with nothing to download.",
-      "Message friends on the Social tab, with stickers and games to share.",
-      "Voice calls with friends, with mute and speaker.",
-      "A new look, and the store does less work when it opens."
+      "A new challenge every day, with a streak for every day in a row.",
+      "See who’s best: each built-in game has a scoreboard with your friends.",
+      "Bronze, silver and gold medals for every built-in game.",
+      "Your scores follow your account to a new phone."
     ]
   },
   "owner": "B86B485EE2CF44C3",
