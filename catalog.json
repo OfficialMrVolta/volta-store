@@ -1,14 +1,13 @@
 {
   "store": {
-    "version": "7.0",
-    "versionCode": 33,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-7.0.apk",
-    "sha256": "bc3e6a577546c4e8565e6dd1217206ec701be9dd5987bbaa32074ca7e24b05fb",
+    "version": "7.1",
+    "versionCode": 34,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-7.1.apk",
+    "sha256": "20a5e304b84a2172c4c3c8eca9bb4b25b95981c3e209a5da5c6740c3b08fcac6",
     "notes": [
-      "A new challenge every day, with a streak for every day in a row.",
-      "See who’s best: each built-in game has a scoreboard with your friends.",
-      "Bronze, silver and gold medals for every built-in game.",
-      "Your scores follow your account to a new phone."
+      "A shop for badges, special pictures, themes and game extras, once Volta puts them on sale. Every game stays free.",
+      "You pay on Volta’s payment page in your browser. The app never sees your card.",
+      "For the store owner: game uploads keep going when you switch tabs, use another app or close this one."
     ]
   },
   "owner": "B86B485EE2CF44C3",
