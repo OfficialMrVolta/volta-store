@@ -1,9 +1,16 @@
 {
   "store": {
-    "version": "5.0",
-    "versionCode": 28,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.0.apk",
-    "sha256": "6a6b1e8348d711fa006f357f3b4c3867c6d2fd59c219129f0ac61805615f314c"
+    "version": "5.1",
+    "versionCode": 29,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-5.1.apk",
+    "sha256": "bccbb50f3eaf72eabbe51e522ff84eab5b853337d5fa5cd96eb14b177554422f",
+    "notes": [
+      "A change log with every version of the store, on the Account tab.",
+      "After an update, the Store tab lists what changed.",
+      "From now on, you can read what’s in an update before you tap Update.",
+      "Tapping the “updated” notification opens the change log.",
+      "Removed “Talk to Volta” from the Account tab. Feedback is on each game’s page."
+    ]
   },
   "owner": "B86B485EE2CF44C3",
   "links": [
