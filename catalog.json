@@ -1,13 +1,14 @@
 {
   "store": {
-    "version": "7.1",
-    "versionCode": 34,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-7.1.apk",
-    "sha256": "20a5e304b84a2172c4c3c8eca9bb4b25b95981c3e209a5da5c6740c3b08fcac6",
+    "version": "8.0",
+    "versionCode": 35,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-8.0.apk",
+    "sha256": "976b60c9f89f68540e540da317ec0a67329d374087a23dbe03640ec2f56532e9",
     "notes": [
-      "A shop for badges, special pictures, themes and game extras, once Volta puts them on sale. Every game stays free.",
-      "You pay on Volta’s payment page in your browser. The app never sees your card.",
-      "For the store owner: game uploads keep going when you switch tabs, use another app or close this one."
+      "Volta Music: ten full songs to play while you look around. They work without internet.",
+      "Four new games: Canyon Glide, Penguin Slide, Bubble Grove and Balloon Bop.",
+      "Four new themes: Desert, Arctic, Autumn and Above the clouds.",
+      "This is a bigger download, about 20 MB, so Wi-Fi is a good idea."
     ]
   },
   "owner": "B86B485EE2CF44C3",
