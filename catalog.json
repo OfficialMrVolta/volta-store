@@ -1,21 +1,20 @@
 {
   "store": {
-    "version": "9.0",
-    "versionCode": 37,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.0.apk",
-    "sha256": "198bd1645b2b2768455481c2552177c0a6033501e0c4c5eaacd44c895d53f6e1",
+    "version": "9.1",
+    "versionCode": 38,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.1.apk",
+    "sha256": "827036ece16fe4db0fc2ea37f667648af50e1ebe18a7640cf039290d764782d9",
     "notes": [
-      "A whole new look, with a new font, new colors and cleaner pages everywhere.",
-      "New on the Store tab: a Free Games panel, genre cards, ranked lists and a News page.",
-      "Tap the + on a cover to add a game to your library or wishlist. Your library now shows big covers.",
-      "Miss the orange? It’s now a theme called Volta orange."
+      "The store now knows what device you’re on.",
+      "You can only install and play games made for your device. Other games say which devices they’re for.",
+      "In Browse, set Plays on to This device to see only games that work for you."
     ],
     "windows": {
-      "version": "9.0",
-      "versionCode": 37,
-      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.0.exe",
-      "sha256": "7a5586f7c4efc3b156c07b05d1b79627fff9386184c4b9d1a37a963c8daa35c5",
-      "sig": "3MqRFwKAhMR/myx9wohm/UmhNcBKW0rHLVl/oqJ1g2/SfiwZ3AQbn11MajG/u2hJgDbcXh/s64DlXP+pWYxSBw=="
+      "version": "9.1",
+      "versionCode": 38,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.1.exe",
+      "sha256": "544f8b67027f11ae2649919c918d18a86ac6b6648c20056c411bc0a5e381f13e",
+      "sig": "ztBpUyJXlHpS5YbUysULrDBL30tCym99ge2jeCLi8usoGJi2TSG/KdVGmUhYDzUmL4+2Ni0qR/J8XqOLEeETCg=="
     }
   },
   "owner": "B86B485EE2CF44C3",
