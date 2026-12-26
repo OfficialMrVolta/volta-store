@@ -1,13 +1,14 @@
 {
   "store": {
-    "version": "8.1",
-    "versionCode": 36,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-8.1.apk",
-    "sha256": "efc8a1f569b82e46c8821455466d16cf62a75997119ba03d4cb2f63f286a6c37",
+    "version": "9.0",
+    "versionCode": 37,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.0.apk",
+    "sha256": "198bd1645b2b2768455481c2552177c0a6033501e0c4c5eaacd44c895d53f6e1",
     "notes": [
-      "All ten songs in Volta Music are new recordings with a whole band: guitars, piano, brass, strings, sax, organ, choir and 808 bass.",
-      "Much bigger beats, with layered drums, fills, hi-hat rolls and build-ups.",
-      "All twelve built-in games have new music too."
+      "A whole new look, with a new font, new colors and cleaner pages everywhere.",
+      "New on the Store tab: a Free Games panel, genre cards, ranked lists and a News page.",
+      "Tap the + on a cover to add a game to your library or wishlist. Your library now shows big covers.",
+      "Miss the orange? It’s now a theme called Volta orange."
     ]
   },
   "owner": "B86B485EE2CF44C3",
