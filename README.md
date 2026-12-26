@@ -2,7 +2,7 @@
 
 The app for Volta Incorporated games, for Android and Windows.
 
-**[Download for Android (9.3)](https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.3.apk)** and open it to install. Needs Android 8 or newer.
+**[Download for Android (9.3)](https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.4.apk)** and open it to install. Needs Android 8 or newer.
 
 **[Download for Windows (9.3)](https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.3.exe)** and open it to install. Needs Windows 10 or 11 (64-bit). If Windows says it protected your PC, choose **More info**, then **Run anyway**: the installer isn’t signed with a paid certificate yet.
 

@@ -1,13 +1,12 @@
 {
   "store": {
-    "version": "9.3",
-    "versionCode": 40,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.3.apk",
-    "sha256": "25dc93538b6427dd4cb2bf4e84e8c2338e6b4eee038f90096160f1651368e01f",
+    "version": "9.4",
+    "versionCode": 41,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.4.apk",
+    "sha256": "39d6cfa2abc9c5d9e40877059a9fcad43a6da23519cec5c102e2394f25d3e32b",
     "notes": [
-      "Games can have a Windows version now. On a PC, tap Install, then Play.",
-      "Payment pages open right inside the app. The payment page or Google can save your card, so it’s quicker next time.",
-      "Games with only an Android file say so on a PC."
+      "The store is set up for Meta Quest. It opens in a wide window that you can resize.",
+      "VR games install and start from it."
     ],
     "windows": {
       "version": "9.3",
