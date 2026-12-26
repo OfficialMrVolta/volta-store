@@ -62,7 +62,7 @@
       "id": "apex-jungle",
       "title": "Apex Jungle",
       "tagline": "Swing, climb and tag your friends through the treetops.",
-      "platform": "Quest VR",
+      "platform": "Quest VR, Windows PC",
       "package": "com.apexjungle.game",
       "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/com-apexjungle-game-1-my4opjrc.apk",
       "sha256": "ad953ab0f2e7e8f81b79112f30400a278c0d960b22831abd66ff95719b6d19c3",
@@ -81,7 +81,7 @@
         "The Gem Market: hats, fur dyes, face paint, gear and hand trails"
       ],
       "developer": "B86B485EE2CF44C3",
-      "status": "Out now",
+      "status": "Coming soon",
       "released": "2026-12-26T17:19:51.900Z",
       "opens": "2027-01-31T21:14:00.000Z"
     }
