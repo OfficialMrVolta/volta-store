@@ -1,14 +1,13 @@
 {
   "store": {
-    "version": "8.0",
-    "versionCode": 35,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-8.0.apk",
-    "sha256": "976b60c9f89f68540e540da317ec0a67329d374087a23dbe03640ec2f56532e9",
+    "version": "8.1",
+    "versionCode": 36,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-8.1.apk",
+    "sha256": "efc8a1f569b82e46c8821455466d16cf62a75997119ba03d4cb2f63f286a6c37",
     "notes": [
-      "Volta Music: ten full songs to play while you look around. They work without internet.",
-      "Four new games: Canyon Glide, Penguin Slide, Bubble Grove and Balloon Bop.",
-      "Four new themes: Desert, Arctic, Autumn and Above the clouds.",
-      "This is a bigger download, about 20 MB, so Wi-Fi is a good idea."
+      "All ten songs in Volta Music are new recordings with a whole band: guitars, piano, brass, strings, sax, organ, choir and 808 bass.",
+      "Much bigger beats, with layered drums, fills, hi-hat rolls and build-ups.",
+      "All twelve built-in games have new music too."
     ]
   },
   "owner": "B86B485EE2CF44C3",
