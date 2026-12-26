@@ -1,20 +1,20 @@
 {
   "store": {
-    "version": "9.2",
-    "versionCode": 39,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.2.apk",
-    "sha256": "1e8f5519fa2d4736be54d698e55dc47375c0d24c8afaf2a86c984a6649f1d1c1",
+    "version": "9.3",
+    "versionCode": 40,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.3.apk",
+    "sha256": "25dc93538b6427dd4cb2bf4e84e8c2338e6b4eee038f90096160f1651368e01f",
     "notes": [
-      "Made a game? You can now sell extras in it, like skins or levels.",
-      "Games with extras show them on their page, with the price and who sells them. The games stay free.",
-      "What you buy stays with your account, and the game knows what you own when you open it from the store."
+      "Games can have a Windows version now. On a PC, tap Install, then Play.",
+      "Payment pages open right inside the app. The payment page or Google can save your card, so it’s quicker next time.",
+      "Games with only an Android file say so on a PC."
     ],
     "windows": {
-      "version": "9.2",
-      "versionCode": 39,
-      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.2.exe",
-      "sha256": "019c78d728fba8eabec1b5f15131e39a2caa9fa6fd00c67fa064ddb943b0cadd",
-      "sig": "2zL9NeKMPip6Usf+j55rqKrTR40DUoV+RAT4yzifqwsTrrc3DKH/OJDcvuYAQw0k4EoTEt7xfMunQSa8OrpdBw=="
+      "version": "9.3",
+      "versionCode": 40,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.3.exe",
+      "sha256": "82fa88e5e20165c67e10b6e22b43061184e2208d5548709657031d81346e65da",
+      "sig": "Q+U4aD0FOdm1VOtXTkxPRSeDXUJ03Fd+bSSxfksMdedML8PbFjmv7pS1mx/QcBBmGT3jX85/IOeJUVVpio4eDg=="
     }
   },
   "owner": "B86B485EE2CF44C3",
@@ -55,7 +55,8 @@
       ],
       "developer": "548A6C7F19C47E2B",
       "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/com-epicgames-portal-50115-my4968m5.apk",
-      "status": "Out now"
+      "status": "Out now",
+      "link": "https://store.epicgames.com/"
     },
     {
       "id": "apex-jungle",
