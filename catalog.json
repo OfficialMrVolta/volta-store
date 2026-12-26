@@ -67,8 +67,10 @@
       "platform": "Quest VR, Pico VR, PC VR, Android phone, Android tablet, Android TV, iPhone and iPad, Windows PC, Mac, Linux, Web browser",
       "about": "Not a game you can get fortnite on it",
       "features": [],
-      "cover": "",
-      "shots": [],
+      "cover": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg",
+      "shots": [
+        "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg"
+      ],
       "developer": "548A6C7F19C47E2B",
       "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/com-epicgames-portal-50115-my4968m5.apk",
       "status": "Out now"
