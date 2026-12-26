@@ -1,20 +1,20 @@
 {
   "store": {
-    "version": "9.1",
-    "versionCode": 38,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.1.apk",
-    "sha256": "827036ece16fe4db0fc2ea37f667648af50e1ebe18a7640cf039290d764782d9",
+    "version": "9.2",
+    "versionCode": 39,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.2.apk",
+    "sha256": "1e8f5519fa2d4736be54d698e55dc47375c0d24c8afaf2a86c984a6649f1d1c1",
     "notes": [
-      "The store now knows what device you’re on.",
-      "You can only install and play games made for your device. Other games say which devices they’re for.",
-      "In Browse, set Plays on to This device to see only games that work for you."
+      "Made a game? You can now sell extras in it, like skins or levels.",
+      "Games with extras show them on their page, with the price and who sells them. The games stay free.",
+      "What you buy stays with your account, and the game knows what you own when you open it from the store."
     ],
     "windows": {
-      "version": "9.1",
-      "versionCode": 38,
-      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.1.exe",
-      "sha256": "544f8b67027f11ae2649919c918d18a86ac6b6648c20056c411bc0a5e381f13e",
-      "sig": "ztBpUyJXlHpS5YbUysULrDBL30tCym99ge2jeCLi8usoGJi2TSG/KdVGmUhYDzUmL4+2Ni0qR/J8XqOLEeETCg=="
+      "version": "9.2",
+      "versionCode": 39,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.2.exe",
+      "sha256": "019c78d728fba8eabec1b5f15131e39a2caa9fa6fd00c67fa064ddb943b0cadd",
+      "sig": "2zL9NeKMPip6Usf+j55rqKrTR40DUoV+RAT4yzifqwsTrrc3DKH/OJDcvuYAQw0k4EoTEt7xfMunQSa8OrpdBw=="
     }
   },
   "owner": "B86B485EE2CF44C3",
