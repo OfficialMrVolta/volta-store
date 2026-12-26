@@ -1,19 +1,20 @@
 {
   "store": {
-    "version": "9.4",
-    "versionCode": 41,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.4.apk",
-    "sha256": "39d6cfa2abc9c5d9e40877059a9fcad43a6da23519cec5c102e2394f25d3e32b",
+    "version": "9.5",
+    "versionCode": 42,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.5.apk",
+    "sha256": "3e8604b30c9f64b68bc1c43b25297d0bd9e615facf8db14dc4bc979e70aa8380",
     "notes": [
-      "The store is set up for Meta Quest. It opens in a wide window that you can resize.",
-      "VR games install and start from it."
+      "In-app purchases are easy to find on the Developer tab, and paying opens on top of the app.",
+      "Developers get release dates, beta tests, sales, news posts and a team.",
+      "Report a bug from a game’s page and see when it’s fixed."
     ],
     "windows": {
-      "version": "9.3",
-      "versionCode": 40,
-      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.3.exe",
-      "sha256": "82fa88e5e20165c67e10b6e22b43061184e2208d5548709657031d81346e65da",
-      "sig": "Q+U4aD0FOdm1VOtXTkxPRSeDXUJ03Fd+bSSxfksMdedML8PbFjmv7pS1mx/QcBBmGT3jX85/IOeJUVVpio4eDg=="
+      "version": "9.5",
+      "versionCode": 42,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.5.exe",
+      "sha256": "abeae95c78edf1e4be4978c1517355d12fa8a07731dcb00edc1e24176652fd7c",
+      "sig": "I1BYwTtLVylN4i48Sa6tg5f7kNa9RK0eGMX1oDB9+P2/7tVoI5r3hKiVIm+XOyEol7wsCtkTIFmpqVN7f+buDw=="
     }
   },
   "owner": "B86B485EE2CF44C3",
