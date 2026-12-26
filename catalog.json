@@ -9,7 +9,14 @@
       "New on the Store tab: a Free Games panel, genre cards, ranked lists and a News page.",
       "Tap the + on a cover to add a game to your library or wishlist. Your library now shows big covers.",
       "Miss the orange? It’s now a theme called Volta orange."
-    ]
+    ],
+    "windows": {
+      "version": "9.0",
+      "versionCode": 37,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.0.exe",
+      "sha256": "7a5586f7c4efc3b156c07b05d1b79627fff9386184c4b9d1a37a963c8daa35c5",
+      "sig": "3MqRFwKAhMR/myx9wohm/UmhNcBKW0rHLVl/oqJ1g2/SfiwZ3AQbn11MajG/u2hJgDbcXh/s64DlXP+pWYxSBw=="
+    }
   },
   "owner": "B86B485EE2CF44C3",
   "links": [
