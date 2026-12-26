@@ -1,0 +1,17 @@
+name = "volta-payments"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+# STRIPE_KEY is a secret. It's added in the Cloudflare dashboard, never in a file.
+[vars]
+CATALOG = "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/catalog.json"
+
+[[durable_objects.bindings]]
+name = "TILL"
+class_name = "Till"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Till"]
