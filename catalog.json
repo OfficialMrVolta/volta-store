@@ -31,6 +31,26 @@
   ],
   "games": [
     {
+      "id": "epic-games-store",
+      "released": "2026-12-26T10:05:53.800Z",
+      "package": "com.epicgames.portal",
+      "sha256": "a344f4ec1917fbe4bacd2a30c7a0d58fda914999604ef94e88df666b3358ace2",
+      "version": "1.7.6",
+      "versionCode": 50115,
+      "title": "Epic Games Store",
+      "tagline": "the store by epic games not by anyone else or me",
+      "platform": "Quest VR, Pico VR, PC VR, Android phone, Android tablet, Android TV, iPhone and iPad, Windows PC, Mac, Linux, Web browser",
+      "about": "Not a game you can get fortnite on it",
+      "features": [],
+      "cover": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg",
+      "shots": [
+        "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg"
+      ],
+      "developer": "548A6C7F19C47E2B",
+      "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/com-epicgames-portal-50115-my4968m5.apk",
+      "status": "Out now"
+    },
+    {
       "id": "apex-jungle",
       "title": "Apex Jungle",
       "tagline": "Swing, climb and tag your friends through the treetops.",
@@ -54,26 +74,6 @@
       ],
       "developer": "B86B485EE2CF44C3",
       "status": "Coming soon"
-    },
-    {
-      "id": "epic-games-store",
-      "released": "2026-12-26T10:05:53.800Z",
-      "package": "com.epicgames.portal",
-      "sha256": "a344f4ec1917fbe4bacd2a30c7a0d58fda914999604ef94e88df666b3358ace2",
-      "version": "1.7.6",
-      "versionCode": 50115,
-      "title": "Epic Games Store",
-      "tagline": "the store by epic games not by anyone else or me",
-      "platform": "Quest VR, Pico VR, PC VR, Android phone, Android tablet, Android TV, iPhone and iPad, Windows PC, Mac, Linux, Web browser",
-      "about": "Not a game you can get fortnite on it",
-      "features": [],
-      "cover": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg",
-      "shots": [
-        "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/img/up/d6bdc876fd87d9803cd3.jpg"
-      ],
-      "developer": "548A6C7F19C47E2B",
-      "apk": "https://github.com/OfficialMrVolta/volta-store/releases/download/game-files/com-epicgames-portal-50115-my4968m5.apk",
-      "status": "Out now"
     }
   ],
   "hidden": [],
