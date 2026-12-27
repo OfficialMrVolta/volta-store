@@ -1,20 +1,20 @@
 {
   "store": {
-    "version": "9.6",
-    "versionCode": 43,
-    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.6.apk",
-    "sha256": "9f01aa8c98ce71fd281d9077f6ddffb7a877303fe8aa65dbc7904ab0e86bcc7b",
+    "version": "9.7",
+    "versionCode": 44,
+    "apk": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaStore-9.7.apk",
+    "sha256": "7e21f0313e6c026e66922617f953c9f67ec3999c2d37967b6dc05a29b6c4116a",
     "notes": [
-      "The store is ready to unlock what you buy by itself, with no order number to type, once Volta turns it on.",
-      "Getting ready: the monthly Supporter pack, with a badge, gold name, pictures and themes.",
-      "For the store’s owner: connect Stripe under Shop, and try it with pretend money first."
+      "Sign in to download games or add them to your library or wishlist. An account is free.",
+      "Tap Install or Add while signed out, and it finishes once you’re signed in.",
+      "The built-in games still play without an account."
     ],
     "windows": {
-      "version": "9.6",
-      "versionCode": 43,
-      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.6.exe",
-      "sha256": "219750fef5b39981ebafb8e97312831426a0043911f1f35721f9191bf1a6d262",
-      "sig": "g9ZT4XscapaC/fNnLdKa2WDVRFipjT1gIFrI8UO03xhk+OvXWCJazKnCysL54RgPpKwb9lS8J3crD+5AKQ8KDg=="
+      "version": "9.7",
+      "versionCode": 44,
+      "url": "https://raw.githubusercontent.com/OfficialMrVolta/volta-store/main/app/VoltaGamesStore-Setup-9.7.exe",
+      "sha256": "61118080ee062baf1d96effd73e95b60341c35c6330f6c35fec078dbc466487a",
+      "sig": "0xcJSCv7Ld2iQZuQLfp8N4mZ3VXjdT1X9d+fJw44jzZ7fabEnM1GnMP6Ht2GQts00aRgTXC6fz/qa2g88Cj2BQ=="
     }
   },
   "owner": "B86B485EE2CF44C3",
